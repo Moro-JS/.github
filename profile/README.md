@@ -32,6 +32,11 @@ We believe developers should spend less time wrestling with framework limitation
 a **multi-runtime, intelligent-routing framework** designed for Node.js, Edge, Lambda, and Workers. 
 [`NPM @morojs/moro`](https://www.npmjs.com/package/@morojs/moro) 
 
+### Moro Engine
+[`Moro Engine`](https://github.com/Moro-JS/engine) is our high-performance networking foundation:
+a **native C++ HTTP engine with direct V8 bindings** designed for ultra-low latency, high-throughput request processing, and native HTTP/1.1, HTTP/2, WebSocket, and TLS support. Distributed as prebuilt binaries across supported Node.js versions and platforms.
+[`NPM @morojs/engine`](https://www.npmjs.com/package/@morojs/engine)
+
 ### MoroCli  
 [`Moro CLI`](https://github.com/Moro-JS/cli) is our comprehensive development toolkit:  
 a **multi-runtime, intelligent-scaffolding CLI** designed for rapid project creation, module generation, and deployment across Node.js, Edge, Lambda, and Workers environments. 
